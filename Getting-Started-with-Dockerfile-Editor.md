@@ -1,5 +1,5 @@
-h1. Installation
-h1. Usage
-h2. File Assocations
-h2. Content Assist
-h2. Custom Syntax Coloring
+# Installation
+# Usage
+## File Assocations
+## Content Assist
+## Custom Syntax Coloring
